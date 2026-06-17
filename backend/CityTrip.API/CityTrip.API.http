@@ -1,0 +1,6 @@
+@CityTrip.API_HostAddress = http://localhost:5071
+
+GET {{CityTrip.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
